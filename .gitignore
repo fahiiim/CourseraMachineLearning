@@ -1,4 +1,8 @@
 **/ml_login_data.mat
 **/ocatve_workspace
-config.bat
 node_modules
+
+# restored: rules the malware removed
+.env
+.env.*
+!.env.example
